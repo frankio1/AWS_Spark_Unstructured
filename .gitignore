@@ -1,0 +1,11 @@
+# Python environment tracker folder
+.venv/
+__pycache__/
+*.pyc
+
+# Local Spark & Java metadata caches
+ivy_cache/
+spark_checkpoints/
+
+# IDE settings folder
+.idea/
